@@ -1,0 +1,53 @@
+﻿goods_id,goods_name,category,cost_price,stock_num
+1,Clothing_1500元商品,Clothing,182.59,103
+2,Shoes_514元商品,Shoes,97.37,484
+3,Clothing_300元商品,Clothing,30.66,248
+4,Shoes_857元商品,Shoes,185.15,259
+5,Books_61元商品,Books,111.24,682
+6,Cosmetics_341元商品,Cosmetics,137.94,461
+7,Clothing_600元商品,Clothing,152.58,732
+8,Clothing_900元商品,Clothing,49.63,464
+9,Technology_600元商品,Technology,190.63,822
+10,Food & Beverage_10元商品,Food & Beverage,33.5,710
+11,Books_15元商品,Books,151.77,124
+12,Toys_143元商品,Toys,26.23,324
+13,Books_30元商品,Books,9.98,699
+14,Food & Beverage_16元商品,Food & Beverage,196.44,678
+15,Technology_300元商品,Technology,139.26,151
+16,Food & Beverage_5元商品,Food & Beverage,164.54,620
+17,Technology_5250元商品,Technology,186.85,740
+18,Books_76元商品,Books,174.06,681
+19,Toys_72元商品,Toys,127.12,300
+20,Cosmetics_503元商品,Cosmetics,113.05,65
+21,Shoes_686元商品,Shoes,90.13,334
+22,Cosmetics_422元商品,Cosmetics,68.93,660
+23,Toys_108元商品,Toys,140.08,326
+24,Technology_1200元商品,Technology,16.97,388
+25,Technology_1500元商品,Technology,54.07,743
+26,Cosmetics_381元商品,Cosmetics,191.25,685
+27,Books_45元商品,Books,190.02,918
+28,Technology_4200元商品,Technology,169.65,610
+29,Cosmetics_463元商品,Cosmetics,68.17,914
+30,Souvenir_59元商品,Souvenir,41.63,454
+31,Food & Beverage_26元商品,Food & Beverage,163.92,595
+32,Souvenir_35元商品,Souvenir,81.03,707
+33,Food & Beverage_21元商品,Food & Beverage,115.01,937
+34,Souvenir_23元商品,Souvenir,98.41,346
+35,Technology_2100元商品,Technology,81.93,592
+36,Toys_36元商品,Toys,102.35,505
+37,Technology_900元商品,Technology,54.61,845
+38,Technology_3150元商品,Technology,156.43,780
+39,Toys_179元商品,Toys,166.28,918
+40,Food & Beverage_300元商品,Food & Beverage,25.63,342
+41,Food & Beverage_900元商品,Food & Beverage,150.36,182
+42,Clothing_1200元商品,Clothing,187.76,538
+43,Food & Beverage_1200元商品,Food & Beverage,25.84,124
+44,Food & Beverage_1500元商品,Food & Beverage,192.71,284
+45,Shoes_171元商品,Shoes,7.95,670
+46,Technology_1050元商品,Technology,111.61,12
+47,Shoes_343元商品,Shoes,111.22,622
+48,Souvenir_47元商品,Souvenir,148.9,328
+49,Food & Beverage_600元商品,Food & Beverage,13.31,245
+50,Souvenir_12元商品,Souvenir,115.33,355
+51,Souvenir_59元商品,Souvenir,171.21,131
+52,Souvenir_35元商品,Souvenir,7.16,444
